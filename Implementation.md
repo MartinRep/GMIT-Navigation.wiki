@@ -76,7 +76,7 @@ For communication with database neo4j-typescript types was used. Request and res
     }];
 }`
 
-Converting response data is managed by nested foreach loops as that was the only way for to deal with nested object arrays. Especially when querying for the shortest path. Then the data are pushed into the string array to be processed into actual directions in showRoute() function.
+Converting response data is managed by nested foreach loops as that was the only way to deal with nested object arrays. Especially when querying for the shortest path. Then the data are pushed into the string array to be processed into actual directions in showRoute() function.
 
 ### Data processing
 This is the sample data array after it is extracted from the neo4j response:  
