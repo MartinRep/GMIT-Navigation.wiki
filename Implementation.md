@@ -30,6 +30,19 @@ CREATE (c18)-[:Access{connection:['up']}]->(c19)`
 Make the corridor section division in picture bellow. This is to create navigation junktions.  
 ![Corridor division](https://github.com/MartinRep/GMIT-Navigation/blob/master/assets/CorridorDivision.png)
 
+### Relationship between corridor and stairway
+First, we create stairway nodes.  
+`CREATE (s16d:Stairs{name:"down the stairs"})
+CREATE (s16u:Stairs{name:"up the stairs"})`  
+Then we connect them to appropriate corridors as explained in the design section.  
+`CREATE (c17)-[:Access{connection:['down']}]->(s16d)`  
+`CREATE (s16d)-[:Access{connection:['down']}]->(c15)`  
+`CREATE (c15)-[:Access{connection:['up']}]->(s16u)`  
+`CREATE (s16u)-[:Access{connection:['up']}]->(c17)`  
+**Please see the pictures bellow.**  
+
+![StairwayDB](https://github.com/MartinRep/GMIT-Navigation/blob/master/assets/Stairway.PNG)
+![StairwayLayout](https://github.com/MartinRep/GMIT-Navigation/blob/master/assets/StairwayLayout.png)
 
 ## Application DB API
 
