@@ -2,3 +2,6 @@
 
 # Ionic app structure
 
+## Google maps
+
+
