@@ -15,13 +15,14 @@ The actual navigation is achieved thanks to the functionality of a graph-based d
 ## Database schema
 Database schema was created to mimic the actual layout of the building.  
 Bellow, we can see a section of the building layout.
-
+![Sample layout](https://github.com/MartinRep/GMIT-Navigation/blob/master/assets/RoomsLayout.PNG)
 
 And here we can see a graph representation of that layout.
-
+![DB schema](https://github.com/MartinRep/GMIT-Navigation/blob/master/assets/DB%20schema.PNG)
 
 ### Rooms
-Rooms are represented as nodes, as they will be used as beginnings and end reference points. They are given only one label, name, which is the room number. This name is always more the 2 digits long. It is used by the application to determine if the node is a room or corridor. Other means can be implemented, like implementing label of type, but name length solution seemed as the right one for this case. They are connected to the corridor with 2 directional relationships. One directional relationship originated from the room, another one directed to the room.
+Rooms are represented as nodes, as they will be used as beginnings and end reference points. They are given only one label, name, which is the room number. This name is always more the 2 digits long. It is used by the application to determine if the node is a room or corridor. Other means can be implemented, like implementing label of type, but name length solution seemed as the right one for this case. They are connected to the corridor with 2 directional relationships. One directional relationship originated from the room, another one directed to the room.  
+![Room3Corridor](https://github.com/MartinRep/GMIT-Navigation/blob/master/assets/Room2Corridor.PNG)
 
 ### Corridors
 Corridors are represented as nodes with only one label, name. This is the number of the corridor. As no official names of corridors came to my knowledge, they were assigned. Those are always no more than 2 characters long, to distinguish them from rooms in database queries. Furthermore, corridors are divided into the sections between junctions and stairways. Corridors have 2 directional relationships for every room, corridor. Stairways are an exception as they are connected only with one relationship per stairway node. This is explained in more detail bellow.
@@ -36,11 +37,7 @@ For **LEFT** down = left, left = straight, up = right, right = back
 For **RIGHT** down = right, left = back, up = left, right = straight  
 For **DOWN** down = straight, left = right, up = back, right = left  
 For **UP** down = back, left = left, up = straight, right = right  
-
-# Ionic app structure
-
-## Google maps
-
+ 
 
 ### References
 [1] The Global Positioning System (GPS). A space-based radio navigation system.
