@@ -81,7 +81,7 @@ Converting response data is managed by nested foreach loops as that was the only
 ### Data processing
 This is the sample data array after it is extracted from the neo4j response:  
 `["482", "down", "42", "right", "15", "up", "up the stairs", "up", "17", "up", "18", "up", "19", "right", "20", "down", "201d"]`  
-Data is processed in a for loop starting from the second index, as the first index is origin room and the second index is the direction in which room is connected to the corridor. This was explained in the design section. Data are processed on +2 basis to work with nodes (corridors, stairways) and to allow conversion of direction as that has to be done on previous/next direction model. Few conditions are implemented to make direction more user-friendly and to check if the next node isn't the last one, so messages can be modified appropriately. That is well documented in actual code and will be better understood there.
+Data is processed in a for loop starting from the second index, as the first index is origin room and the second index is the direction in which room is connected to the corridor. This was explained in the design section. Data are processed on +2 basis to work with nodes (corridors, stairways) and to allow conversion of direction as that has to be done on previous/next direction model. Few conditions are implemented to make direction more user-friendly and to check if the next node isn't the last one, so messages can be modified appropriately. That is well documented in actual code and can be better understood there.
 
 
 
