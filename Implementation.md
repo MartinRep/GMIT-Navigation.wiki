@@ -53,7 +53,8 @@ This tab is loaded as first and contains a short description of the application 
 ### Map section
 This tab contains google map division. Loading animation is present on initialization to allow time for data to be fetched from the net. ngAfterViewInit() function was used to prevent undefined division usage in the code. This Ionic function makes sure that all HTML elements are initialized before any code is executed. Map division was archived by usings googles API and importing 
 `<script src="http://maps.google.com/maps/api/js?key=##Custom Google API KEY###"></script>` into the [index.html](https://github.com/MartinRep/GMIT-Navigation/blob/master/gmitnav/src/index.html) file. Google maps were used as it has good support and is widely used in the development and currently has generous free quotas. To use it in the application it has to be declared as a variable. `declare var google;`  The intent of using a map in this tab is to generate graphics interface for navigation by applying image overlay over the section of the map with GMIT building. That wasn't achieved so far, as implementing native javascript google API was unsuccessful for such a specific task. Extensive research was done on this issue with the question published on forums as well.  
-Current user location is marked on the map with the marker. Possible zoom out of the map is needed as default zoom is set to display only GMIT building. 
+Current user location is marked on the map with the marker. Possible zoom out of the map is needed as default zoom is set to display only GMIT building.  
+![MapTab](https://github.com/MartinRep/GMIT-Navigation/blob/master/assets/Map.PNG)  
 
 ### Navigation section
 This tab contains two input search bars which are narrowing down room selection as it is typed into the input. These room numbers are fetched from the database when the tab is switched to, this makes the room list always up to date. An alert message is displayed in case of internet connection failure. Once the rooms are selected and get the room button pressed both inputs are hidden using *ngIf condition in .html file and list of directions is displayed.  
@@ -76,7 +77,8 @@ For communication with database neo4j-typescript types was used. Request and res
     }];
 }`
 
-Converting response data is managed by nested foreach loops as that was the only way to deal with nested object arrays. Especially when querying for the shortest path. Then the data are pushed into the string array to be processed into actual directions in showRoute() function.
+Converting response data is managed by nested foreach loops as that was the only way to deal with nested object arrays. Especially when querying for the shortest path. Then the data are pushed into the string array to be processed into actual directions in showRoute() function.  
+![DirectionTab](https://github.com/MartinRep/GMIT-Navigation/blob/master/assets/Directions.PNG)
 
 ### Data processing
 This is the sample data array after it is extracted from the neo4j response:  
