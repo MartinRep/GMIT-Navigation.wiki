@@ -2,6 +2,6 @@
 [Description](https://github.com/MartinRep/GMIT-Navigation/wiki/Description)  
 [Design](https://github.com/MartinRep/GMIT-Navigation/wiki/Design)  
 [Implementation](https://github.com/MartinRep/GMIT-Navigation/wiki/Implementation)  
-[Installation & Guide](https://github.com/MartinRep/GMIT-Navigation/wiki/User-Guide)  
+[Installation & User guide](https://github.com/MartinRep/GMIT-Navigation/wiki/User-Guide)  
 [Conclusion](https://github.com/MartinRep/GMIT-Navigation/wiki/Conclusion)  
 
