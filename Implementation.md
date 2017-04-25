@@ -45,7 +45,7 @@ Then we connect them to appropriate corridors as explained in the design section
 ![StairwayLayout](https://github.com/MartinRep/GMIT-Navigation/blob/master/assets/StairwayLayout.png)
 
 ## Application implementation
-As described in the design section Ionic 2 toolkit was used to implement the solution. The application was divided into 3 sections, tabs.
+As described in the design section Ionic 2 toolkit was used to implement the solution. The application was divided into 3 sections, tabs. RESTfull API is used for communication with neo4j database. That was achieved by implementing neo4j-typescript[1] types into the project. Installation is covered in Installation & User guide section.
 
 ### About tab
 This tab is loaded as first and contains a short description of the application and basic user guide. GMIT logo was used as a background.  This was achieved by editing the about.html file. This tab is implicit as it is the only tab that doesn't require an internet connection to function properly and all other tabs fallback to it in the case of connection failure.  
@@ -56,10 +56,34 @@ This tab contains google map division. Loading animation is present on initializ
 Current user location is marked on the map with the marker. Possible zoom out of the map is needed as default zoom is set to display only GMIT building. 
 
 ### Navigation section
-This tab contains two input search bars which are narrowing down room selection as it is typed into the input. These room numbers are fetched from the database when the tab is switched to, this makes the room list always up to date. Once the 
+This tab contains two input search bars which are narrowing down room selection as it is typed into the input. These room numbers are fetched from the database when the tab is switched to, this makes the room list always up to date. An alert message is displayed in case of internet connection failure. Once the rooms are selected and get the room button pressed both inputs are hidden using *ngIf condition in .html file and list of directions is displayed.  
+For communication with database neo4j-typescript types was used. Request and response have their interface format, which is as follow:  
+`interface INeo4jCypherRequest {
+    statements: [{
+        statement: string;
+        parameters?: any;
+        resultDataContents?: ResultDataContents[];  }];}`  
+
+`results: [{
+        columns: string[];
+        data: [{
+            row: any[];
+        }];
+    }];
+    errors: [{
+        code?: string;
+        message?: string;
+    }];
+}`
+
+Converting response data is managed by nested foreach loops as that was the only way for to deal with nested object arrays. Especially when querying for the shortest path. Then the data are pushed into the string array to be processed into actual directions in showRoute() function.
+
+### Data processing
+This is the sample data array after it is extracted from the neo4j response:  
+`["482", "down", "42", "right", "15", "up", "up the stairs", "up", "17", "up", "18", "up", "19", "right", "20", "down", "201d"]`  
+Data is processed in a for loop starting from the second index, as the first index is origin room and the second index is the direction in which room is connected to the corridor. This was explained in the design section. Data are processed on +2 basis to work with nodes (corridors, stairways) and to allow conversion of direction as that has to be done on previous/next direction model. Few conditions are implemented to make direction more user-friendly and to check if the next node isn't the last one, so messages can be modified appropriately. That is well documented in actual code and will be better understood there.
 
 
-### Neo4j-typescript implementation
 
 
 
