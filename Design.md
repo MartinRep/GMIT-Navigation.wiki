@@ -15,7 +15,11 @@ The actual navigation is achieved thanks to the functionality of a graph-based d
 ## Database schema
 Database schema was created to mimic the actual layout of the building.  
 Bellow, we can see a section of the building layout.
-![Sample layout](https://github.com/MartinRep/GMIT-Navigation/blob/master/assets/RoomsLayout.PNG)
+![Sample layout](https://github.com/MartinRep/GMIT-Navigation/blob/master/assets/RoomsLayout.PNG)  
+  
+
+***
+
 
 And here we can see a graph representation of that layout.
 ![DB schema](https://github.com/MartinRep/GMIT-Navigation/blob/master/assets/DB%20schema.PNG)
