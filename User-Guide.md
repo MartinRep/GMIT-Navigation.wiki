@@ -19,7 +19,7 @@ Make note of **GMIT-Navigation/gmitnav/node_modules/neo4j-typescript/** folder. 
 To set up a local database please download neo4j free community edition from [https://neo4j.com/download/](https://neo4j.com/download/)  
 After successful installation run neo4j client on **GMIT-Navigation/gmitnavDB/** folder. Please use username: _neo4j_ and password: _gmitNav_ to get access to the database, if prompted.  
 Alternatively, you can recreate database in your own folder by running content of a  [Cypher file](https://github.com/MartinRep/GMIT-Navigation/blob/master/gmitnavDB/gmitRooms.cql) in the neo4j browser.  
-Please make note you have to change authentication token inside [navigate.ts](https://github.com/MartinRep/GMIT-Navigation/blob/master/gmitnavDB/gmitRooms.cql) file to the one you set up on the first launch of the neo4j.
+If you choose to manually recreate the database please make note of your username and password combination as you will have to be modify [navigate.ts](https://github.com/MartinRep/GMIT-Navigation/blob/master/gmitnavDB/gmitRooms.cql) file.
 
 ## Launch of an app
 Now everything should be ready to launch the Ionic application in your browser.
