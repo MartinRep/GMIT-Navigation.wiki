@@ -1,9 +1,11 @@
+## Development platform
+When choosing the right framework for this project, a couple of options were considered. I consider Java my main programming language and frameworks like Spring[1] and Vaadin[2] were taken into consideration, but when it comes to cross-platform deployment Ionic seemed as a better option, as the final application is intended for users with smartphones. That decision brought me few challenges with using a new language, Typescript and developing my app in an Angular 2 framework. I must say Ionic 2 made it a bit easier.
 
 ## Data storage
 In search of a suitable database, the layout of rooms in GMIT buildings has been taken into consideration as well as their retriever. Graph base database is the best candidate for its better support for a connection between data (relationships), or those implicit connections indicated via foreign-keys in the traditional relational databases. As each node in the graph database model contains a list of relationship records that represent its relationships to other nodes. In this case rooms, corridors and stairways can be represented as nodes. Entry points can be represented as nodes as well. In a graph database, each record has to be examined individually during a query in order to determine the structure of the data in compare to a relational database where data is stored in tables with predetermined columns of certain types and many rows of the same type of information. In this case, corridors would be represented as tables and rooms stored in the rows of an appropriate table, but searching through this kind of data structure would be taxing on resources as whole tables would have to be loaded in compare to a graph-based database. These are much faster than relational databases for connected data. A consequence of this is that query latency in a graph database is proportional to how much of the graph you choose to explore in a query, and is not proportional to the amount of data stored.
 
 ## Navigation
-One of the biggest challenges of designing and consequently implementing indoor navigation is finding users actual position. Traditional means through GPS[1] location service has its limitation penetrating structure and is at their best under the open skies. Using such a system indoor, especially in multilevel buildings is inaccurate, beyond any meaningful usage.  
+One of the biggest challenges of designing and consequently implementing indoor navigation is finding users actual position. Traditional means through GPS[3] location service has its limitation penetrating structure and is at their best under the open skies. Using such a system indoor, especially in multilevel buildings is inaccurate, beyond any meaningful usage.  
 
 Other means to had to be considered. Bluetooth beacons can be used with applications as an indoor positioning system, these helps devices with Bluetooth connectivity such as smartphones to determine their approximate location. These broadcasting devices (beacons) are only a 1-way transmitters to the receiving device. These can be installed on predetermined locations mapped to GPS coordinates. That require some investment and effort to install them. The more simple solution, the one applicable straight away is possible now.  
 
@@ -44,4 +46,6 @@ For **UP** down = back, left = left, up = straight, right = right
  
 
 ### References
-[1] The Global Positioning System (GPS). A space-based radio navigation system.
+[1] The Spring Framework and inversion of control container for the Java platform. https://spring.io/  
+[2] Vaadin is an open-source web framework for rich Internet applications. http://vaadin.com/
+[3] The Global Positioning System (GPS). A space-based radio navigation system.
