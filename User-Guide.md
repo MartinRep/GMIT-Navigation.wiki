@@ -1,12 +1,43 @@
-# installation of components
-## Neo4j
-## Ionic2
-## Neo4j-typescript
+# Installation 
+A few components have to installed to make this project up and running. For the Ionic project to be cloned from git repository and rebuilt first we need to install a **Node.js**[1] from [Node.js](https://nodejs.org/en/download/)  
+
+### Ionic
+Then go to your CLI[2] and run `npm install -g ionic cordova` if you have node.js and ionic installed please make sure you have up to date version by running this same command. 
+
+### Repo clone
+I recommend installing [GIT](https://git-scm.com/downloads) and cloning repository to local drive.  
+Choose folder where you want repository to clone and run  
+`git clone https://github.com/MartinRep/GMIT-Navigation.git`  
+or just download the zipped project from [https://github.com/MartinRep/GMIT-Navigation](https://github.com/MartinRep/GMIT-Navigation)  
+
+Now for the project to run we need to rebuild it, as whitelisted packages from [package.json](https://github.com/MartinRep/GMIT-Navigation/blob/master/gmitnav/node_modules/neo4j-typescript/package.json) were not included in git repo.  
+To do this run these commands in the project folder `npm init` and then `ionic state restore`
+
+Make note of **GMIT-Navigation/gmitnav/node_modules/neo4j-typescript/** folder. This folder is manually copied from git repo to the project and as today was not included in npm packages.  
+
+### Neo4j
+To set up a local database please download neo4j free community edition from [https://neo4j.com/download/](https://neo4j.com/download/)  
+After successful installation run neo4j client on **GMIT-Navigation/gmitnavDB/** folder. Please use username: _neo4j_ and password: _gmitNav_ to get access to the database, if prompted.  
+Alternatively, you can recreate database in your own folder by running content of a  [Cypher file](https://github.com/MartinRep/GMIT-Navigation/blob/master/gmitnavDB/gmitRooms.cql) in the neo4j browser.  
+Please make note you have to change authentication token inside [navigate.ts](https://github.com/MartinRep/GMIT-Navigation/blob/master/gmitnavDB/gmitRooms.cql) file to the one you set up on the first launch of the neo4j.
 
 ## Launch of an app
+Now everything should be ready to launch the Ionic application in your browser.
+Simply run `ionic serve` in the project folder and new browser window should launch with About page of the application.  
+
+### Google maps API key
+If you having problem to display map in the google section, that can be due to google maps API key which is hardwired in the [GMIT-Navigation/gmitnav/src/index.html](https://github.com/MartinRep/GMIT-Navigation/blob/master/gmitnav/src/index.html)  
+You can fix it by acquiring a new key from [https://developers.google.com/maps/documentation/javascript/get-api-key](Google maps API) and replacing the string in script import line.  
+`<script src="http://maps.google.com/maps/api/js?key=HERE GOES THE API KEY">`
 
 ## How to get directions 
 
 ## How to follow directions
 
 ## Current Bugs
+
+
+## References
+[1] Node.js® is a JavaScript runtime built on Chrome's V8 JavaScript engine. 
+[2] CLI. A command-line user interface, also known as a console user interface.
+[3] npm. npm is the default package manager for the JavaScript runtime environment Node.js.
