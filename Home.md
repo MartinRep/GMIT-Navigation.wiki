@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This Repository was created as part of an undergraduate project. It aims to come up with the viable solution for indoor navigation inside building complex such as GMIT[1]. This project proves the concept of proposed design and includes all the programming implementations. This includes a working project in Ionic 2[2], which can be easily deployed to major mobile platforms such as Android[3], iOS[4] as well as Windows mobile[5]. Prototype Neo4j[6] graph database, as well as database design and cypher code to create such a database, are also included.
+This Repository was created as part of an undergraduate project. It aims to come up with the viable solution for indoor navigation inside building complex such as GMIT[1]. This project proves the concept of proposed design and includes all the programming implementations. This includes a working Ionic 2[2] project, which can be easily deployed to mobile platforms such as Android[3], iOS[4] as well as Windows mobile[5]. Prototype Neo4j[6] graph database, as well as database design and cypher code to create such a database, are also included.
 
 ## Project requirements
 
