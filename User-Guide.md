@@ -45,10 +45,10 @@ When using navigation section start typing location room number, these are liste
 Follow the directions displayed with starting your route by facing corridor and having your back to the original location room.
 
 ## Current Bugs
-When miss typing the room number in navigation tab and correcting it to existing one, the app will still display _room mishmash_ error. This is due to room list is being filtered as typed and overwritten by results. This will be addressed in next version. To do correction you need to reenter _Navigation_ tab, by clicking on it. This will reset the tab.  
+When the room number is mistyped in navigation tab and corrected to correct one, the app will still display _room mishmash_ error. This is due to room list is being filtered as typed and overwritten by results. This will be addressed in next version. To do correction you need to reenter _Navigation_ tab, by clicking on it. This will reset the tab.  
 
 
 ## References
-[1] Node.js® is a JavaScript runtime built on Chrome's V8 JavaScript engine. 
-[2] CLI. A command-line user interface, also known as a console user interface.
+[1] Node.js® is a JavaScript runtime built on Chrome's V8 JavaScript engine.  
+[2] CLI. A command-line user interface, also known as a console user interface.  
 [3] npm. npm is the default package manager for the JavaScript runtime environment Node.js.
