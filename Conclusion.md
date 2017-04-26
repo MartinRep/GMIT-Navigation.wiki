@@ -1,3 +1,5 @@
-## Future development
-
 ## Conclusion
+I enjoyed working on this project, even when it was challenging most of the time. I realised how are the database systems important in today's application development. Exploring Typescript brought in me a new interest in web development and I discovered Angular 2 framework as a very powerful developing environment.
+
+## Future development  
+Graphics user interface needs improvement. A future version of the application with implement building layout overlay into map section. lLcation and destination map markers need to be implemented and if possible navigation route map implemented. For that purpose, the database will have to be updated to include latitude and longitude coordinates of every room as well floor they are located in. This was in my mind from the beginning of this project, but due to its complexity and time-consuming data coordinates acquisition and implementation unrealistic in such a short time.
