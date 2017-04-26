@@ -2,16 +2,16 @@
 A few components have to installed to make this project up and running. For the Ionic project to be cloned from git repository and rebuilt first we need to install a **Node.js**[1] from [Node.js](https://nodejs.org/en/download/)  
 
 ### Ionic
-Then go to your CLI[2] and run `npm install -g ionic cordova` if you have node.js and ionic installed please make sure you have up to date version by running this same command. 
+Then go to your CLI[2] and run `npm install -g ionic cordova` if you have node.js and ionic installed please make sure you they are to date version by running the same command. 
 
 ### Repo clone
-I recommend installing [GIT](https://git-scm.com/downloads) and cloning repository to local drive.  
-Choose folder where you want repository to clone and run  
+I recommend installing [GIT](https://git-scm.com/downloads) and cloning repository to local drive using CLI.  
+First, choose project folder then run clone command.  
 `git clone https://github.com/MartinRep/GMIT-Navigation.git`  
-or just download the zipped project from [https://github.com/MartinRep/GMIT-Navigation](https://github.com/MartinRep/GMIT-Navigation)  
+Alternatively, project can be downloaded as zipped file from [https://github.com/MartinRep/GMIT-Navigation](https://github.com/MartinRep/GMIT-Navigation)  
 
-Now for the project to run we need to rebuild it, as whitelisted packages from [package.json](https://github.com/MartinRep/GMIT-Navigation/blob/master/gmitnav/node_modules/neo4j-typescript/package.json) were not included in git repo.  
-To do this run these commands in the project folder `npm init` and then `ionic state restore`
+The project needs to be rebuilt first, as packages from [package.json](https://github.com/MartinRep/GMIT-Navigation/blob/master/gmitnav/node_modules/neo4j-typescript/package.json) were not included in git repo by .gitignore.  
+To do this, run these commands in the project folder `npm init` and then `ionic state restore`
 
 Make note of **GMIT-Navigation/gmitnav/node_modules/neo4j-typescript/** folder. This folder is manually copied from git repo to the project and as today was not included in npm packages.  
 
