@@ -30,11 +30,22 @@ If you having problem to display map in the google section, that can be due to g
 You can fix it by acquiring a new key from [https://developers.google.com/maps/documentation/javascript/get-api-key](Google maps API) and replacing the string in script import line.  
 `<script src="http://maps.google.com/maps/api/js?key=HERE GOES THE API KEY">`
 
-## How to get directions 
+# User Guide.
+Implicit About tab will give you short instruction how to use the application. Please use the tab bar to navigate between tabs.  
 
-## How to follow directions
+![AboutTab](https://github.com/MartinRep/GMIT-Navigation/blob/master/assets/About.PNG)  
+
+### Map tab
+When using map section, you might need to zoom out using pinch gesture, +/- keys or your scroll mouse button to see your current location, as map zoom is set by default to focus on GMIT estate.
+
+### Navigation tab
+When using navigation section start typing location room number, these are listed bellow every input bar and narrow down when you start typing. Please be aware that list of rooms are currently limited and database haven't been updated to be able to query all rooms, yet.
+
+### Directions
+Follow the directions displayed with starting your route by facing corridor and having your back to the original location room.
 
 ## Current Bugs
+When miss typing the room number in navigation tab and correcting it to existing one, the app will still display _room mishmash_ error. This is due to room list is being filtered as typed and overwritten by results. This will be addressed in next version. To do correction you need to reenter _Navigation_ tab, by clicking on it. This will reset the tab.  
 
 
 ## References
