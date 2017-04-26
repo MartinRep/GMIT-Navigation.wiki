@@ -48,7 +48,7 @@ Then we connect them to appropriate corridors as explained in the design section
 As described in the design section Ionic 2 toolkit was used to implement the solution. The application was divided into 3 sections, tabs. RESTfull API is used for communication with neo4j database. That was achieved by implementing neo4j-typescript[1] types into the project. Installation is covered in Installation & User guide section.
 
 ### About tab
-This tab is loaded as first and contains a short description of the application and basic user guide. GMIT logo was used as a background.  This was achieved by editing the about.html file. This tab is implicit as it is the only tab that doesn't require an internet connection to function properly and all other tabs fallback to it in the case of connection failure.  
+This tab is loaded as first and contains a short description of the application and basic user guide. GMIT logo was used as a background.  This was achieved by editing the [about.html](https://github.com/MartinRep/GMIT-Navigation/blob/master/gmitnav/src/pages/about/about.html) file and styled editing [about.scss](https://github.com/MartinRep/GMIT-Navigation/blob/master/gmitnav/src/pages/about/about.scss). Styling is done with Sass stylesheet language, which is an interpreter for CSS and makes styling easier and more effective, in my mind, than CSS. This tab is implicit as it is the only tab that doesn't require an internet connection to function properly and all other tabs fallback to this tab in the case of connection failure.  
 ![AboutPage](https://github.com/MartinRep/GMIT-Navigation/blob/master/assets/About.PNG)  
 
 ### Map section
